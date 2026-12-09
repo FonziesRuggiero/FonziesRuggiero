@@ -7,11 +7,11 @@ I'm passionate about technology, software development, and discovering new ways 
 
 I enjoy exploring new technologies, building projects, solving problems, and continuously improving my skills.
 
-🛠️ Technologies & Tools
-💻 Programming & Software Development
-🌐 Web Technologies
-📚 Continuous Learning
-🚀 What I'm Working On
+-🛠️ Technologies & Tools
+-💻 Programming & Software Development
+-🌐 Web Technologies
+-📚 Continuous Learning
+-🚀 What I'm Working On
 Exploring new technologies and programming languages.
 Developing projects for school.
 Improving my development skills.
