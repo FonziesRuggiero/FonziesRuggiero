@@ -1,9 +1,9 @@
-👋 Hi, I'm FonziesRuggiero!
-💻 Developer(I wish) |  Lifelong Learner
+#👋 Hi, I'm FonziesRuggiero!
+#💻 Developer(I wish) |  Lifelong Learner
 
-Welcome to my GitHub profile! 🚀
+##Welcome to my GitHub profile! 🚀
 
-I'm passionate about technology, software development, and discovering new ways to turn ideas into reality through code.
+###I'm passionate about technology, software development, and discovering new ways to turn ideas into reality through code.
 
 I enjoy exploring new technologies, building projects, solving problems, and continuously improving my skills.
 
